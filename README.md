@@ -65,9 +65,9 @@
   <sub>Language: <strong>Dart</strong> · Stars: <strong>3</strong></sub>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/cian-lien/resume-ai-builder"><strong>resume-ai-builder</strong></a><br>
-  <sub>AI 辅助的简历编辑器。</sub><br><br>
-  <sub>Language: <strong>Vue</strong> · Stars: <strong>2</strong></sub>
+  <a href="https://github.com/cian-lien/rung"><strong>Rung</strong></a><br>
+  <sub>开源求职冲刺全流程工作台，集成实时 A4 简历排版、JD 匹配、AI Diff 审阅、模拟面试与脱敏在线分享。</sub><br><br>
+  <sub>Language: <strong>TypeScript</strong> · Stars: <strong>2</strong></sub>
 </td>
 </tr>
 <tr>
